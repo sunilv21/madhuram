@@ -1,0 +1,178 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A stunning view of a modern hotel exterior at dusk",
+      "imageUrl": "https://images.unsplash.com/photo-1607320874448-d33f052651e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG90ZWwlMjBleHRlcmlvcnxlbnwwfHx8fDE3NjI0MDgzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel exterior"
+    },
+    {
+      "id": "room-1",
+      "description": "A luxurious and spacious king suite with a city view",
+      "imageUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxsdXh1cnklMjBob3RlbCUyMHJvb218ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury hotel room"
+    },
+    {
+      "id": "room-2",
+      "description": "A cozy and elegant double room with modern amenities",
+      "imageUrl": "https://images.unsplash.com/photo-1759264244746-140bbbc54e1b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtb2Rlcm4lMjBob3RlbCUyMHJvb218ZW58MHx8fHwxNzYyMzEzOTg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern hotel room"
+    },
+    {
+      "id": "room-3",
+      "description": "A stylish single room perfect for solo travelers",
+      "imageUrl": "https://images.unsplash.com/photo-1629140727571-9b5c6f6267b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxob3RlbCUyMHJvb218ZW58MHx8fHwxNzYyMjk5MjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel room"
+    },
+    {
+      "id": "room-4",
+      "description": "A penthouse suite with panoramic windows",
+      "imageUrl": "https://images.unsplash.com/photo-1608034809014-73e7d72f25b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZW50aG91c2UlMjBzdWl0ZXxlbnwwfHx8fDE3NjIzNTQ5ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "penthouse suite"
+    },
+    {
+      "id": "room-5",
+      "description": "Family room with multiple beds and a play area",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1582108074095-1730ef6caec9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFtaWx5JTIwaG90ZWwlMjByb29tfGVufDB8fHx8MTc2MjQwODM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "family hotel room"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Guests enjoying a gourmet meal at the hotel restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1621327017866-6fb07e6c96ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmaW5lJTIwZGluaW5nfGVufDB8fHx8MTc2MjM5MDc0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fine dining"
+    },
+    {
+      "id": "gallery-2",
+      "description": "The hotel's infinity pool overlooking the ocean",
+      "imageUrl": "https://images.unsplash.com/photo-1556314231-2f7d9c122691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbmZpbml0eSUyMHBvb2x8ZW58MHx8fHwxNzYyNDAxMTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "infinity pool"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A corporate event being held in the hotel's conference hall",
+      "imageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25mZXJlbmNlJTIwZXZlbnR8ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "conference event"
+    },
+    {
+      "id": "gallery-4",
+      "description": "The elegant and welcoming lobby of the hotel",
+      "imageUrl": "https://images.unsplash.com/photo-1621293954908-907159247fc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3RlbCUyMGxvYmJ5fGVufDB8fHx8MTc2MjQwODM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel lobby"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A wedding reception beautifully set up in the hotel's garden",
+      "imageUrl": "https://images.unsplash.com/photo-1561593367-66c79c2294e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWRkaW5nJTIwcmVjZXB0aW9ufGVufDB8fHx8MTc2MjM0MzU1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wedding reception"
+    },
+    {
+      "id": "gallery-6",
+      "description": "A state-of-the-art gym and fitness center",
+      "imageUrl": "https://images.unsplash.com/photo-1716367840407-f9414a84b325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob3RlbCUyMGd5bXxlbnwwfHx8fDE3NjIzMTc0NTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel gym"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for user Jane Doe",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MjMzOTU2MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Avatar for user John Smith",
+      "imageUrl": "https://images.unsplash.com/photo-1594672830234-ba4cfe1202dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMzMxMzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "attraction-madhav-park-img",
+      "description": "Deer in Madhav National Park.",
+      "imageUrl": "https://images.unsplash.com/photo-1529025797902-c04dc9523016?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxuYXRpb25hbCUyMHBhcmt8ZW58MHx8fHwxNzYyMzMxNDA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "national park"
+    },
+    {
+      "id": "attraction-sakhya-lake-img",
+      "description": "A calm lake with a boat club.",
+      "imageUrl": "https://images.unsplash.com/photo-1658092549011-faadfed69eb4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYWtlJTIwYm9hdHxlbnwwfHx8fDE3NjI0MDgzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lake boat"
+    },
+    {
+      "id": "attraction-karera-sanctuary-img",
+      "description": "Birds flying over a bird sanctuary.",
+      "imageUrl": "https://images.unsplash.com/photo-1671668591091-fd26fddda15c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaXJkJTIwc2FuY3R1YXJ5fGVufDB8fHx8MTc2MjQwODM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bird sanctuary"
+    },
+    {
+      "id": "attraction-bhoora-khon-img",
+      "description": "A scenic waterfall.",
+      "imageUrl": "https://images.unsplash.com/photo-1639727987123-df946e8d9c6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzY2VuaWMlMjB3YXRlcmZhbGx8ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scenic waterfall"
+    },
+    {
+      "id": "attraction-sultangarh-waterfall-img",
+      "description": "A beautiful waterfall in a lush region.",
+      "imageUrl": "https://images.unsplash.com/photo-1640801071431-933688ade3b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWF1dGlmdWwlMjB3YXRlcmZhbGx8ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beautiful waterfall"
+    },
+    {
+      "id": "attraction-bhadaiya-kund-img",
+      "description": "A natural spring suitable for picnics.",
+      "imageUrl": "https://images.unsplash.com/photo-1714408631041-e9d5bb8f7837?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxuYXR1cmFsJTIwc3ByaW5nfGVufDB8fHx8MTc2MjQwODM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "natural spring"
+    },
+    {
+      "id": "attraction-chhatri-scindia-img",
+      "description": "An ornate historical monument.",
+      "imageUrl": "https://images.unsplash.com/photo-1597700959826-5dcacabee120?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoaXN0b3JpY2FsJTIwbW9udW1lbnR8ZW58MHx8fHwxNzYyMzgxMjA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historical monument"
+    },
+    {
+      "id": "attraction-george-castle-img",
+      "description": "A historic castle on a hill.",
+      "imageUrl": "https://images.unsplash.com/photo-1584191686280-0377f2bc8c23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoaXN0b3JpYyUyMGNhc3RsZXxlbnwwfHx8fDE3NjIzNTMyNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historic castle"
+    },
+    {
+      "id": "attraction-madhav-palace-img",
+      "description": "A grand palace with intricate architecture.",
+      "imageUrl": "https://images.unsplash.com/photo-1678915577720-86a211239d40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z3JhbmQlMjBwYWxhY2V8ZW58MHx8fHwxNzYyMzQ1OTcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grand palace"
+    },
+    {
+      "id": "attraction-narwar-fort-img",
+      "description": "A large fort on a hill.",
+      "imageUrl": "https://images.unsplash.com/photo-1697453513640-67db07473ae7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoaXN0b3JpYyUyMGZvcnR8ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historic fort"
+    },
+    {
+      "id": "attraction-surwaya-fort-img",
+      "description": "The ruins of an old fort.",
+      "imageUrl": "https://images.unsplash.com/photo-1708514045966-0699a9dbed9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmb3J0JTIwcnVpbnN8ZW58MHx8fHwxNzYyNDA4MzY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fort ruins"
+    },
+    {
+      "id": "attraction-tatya-tope-memorial-img",
+      "description": "A memorial statue or structure.",
+      "imageUrl": "https://images.unsplash.com/photo-1562315292-5e822aacd150?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZW1vcmlhbCUyMHN0YXR1ZXxlbnwwfHx8fDE3NjI0MDgzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "memorial statue"
+    },
+    {
+      "id": "attraction-shivpuri-museum-img",
+      "description": "The exterior of a regional museum.",
+      "imageUrl": "https://images.unsplash.com/photo-1680634518730-127421de524b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtdXNldW0lMjBleHRlcmlvcnxlbnwwfHx8fDE3NjI0MDgzNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "museum exterior"
+    },
+    {
+      "id": "attraction-banganga-img",
+      "description": "A sacred temple site.",
+      "imageUrl": "https://images.unsplash.com/photo-1676807447368-9aed129d0084?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2FjcmVkJTIwdGVtcGxlfGVufDB8fHx8MTc2MjQwODM2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sacred temple"
+    },
+    {
+      "id": "attraction-motisagar-viewpoint-img",
+      "description": "A scenic viewpoint overlooking a lake.",
+      "imageUrl": "https://images.unsplash.com/photo-1719683190398-e0af4d2b5c02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzY2VuaWMlMjB2aWV3cG9pbnR8ZW58MHx8fHwxNzYyMzI2MzMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scenic viewpoint"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper Functions
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // ✅ FIXED: check Firestore user doc, not custom claim
+    function isAdmin() {
+      return isSignedIn() &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.isAdmin == true;
+    }
+
+    // USERS
+    match /users/{userId} {
+      allow get: if isOwner(userId) || isAdmin();
+      allow list: if isAdmin();
+      allow create: if isSignedIn();
+      allow update, delete: if isOwner(userId) || isAdmin();
+    }
+
+    // ROOMS
+    match /rooms/{roomId} {
+      allow get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // RESERVATIONS
+    match /reservations/{reservationId} {
+      allow create: if isSignedIn();
+      allow get, list, update, delete: if isAdmin();
+    }
+
+    // SERVICE REQUESTS
+    match /{path=**}/serviceRequests/{serviceRequestId} {
+      allow list: if isAdmin();
+    }
+    match /users/{userId}/serviceRequests/{serviceRequestId} {
+      allow get, update, delete: if isOwner(userId) || isAdmin();
+      allow create, list: if isOwner(userId);
+    }
+
+    // NOTIFICATIONS (global)
+    match /notifications/{notificationId} {
+      allow get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // USER NOTIFICATIONS
+    match /users/{userId}/notifications/{notificationId} {
+      allow get, list, create, update, delete: if isOwner(userId);
+    }
+
+    // MENU ITEMS
+    match /menuItems/{menuItemId} {
+      allow get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // EVENTS
+    match /events/{eventId} {
+      allow get, list: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // STAFF
+    match /staff/{staffId} {
+      allow get, list, create, update, delete: if isAdmin();
+    }
+  }
+}

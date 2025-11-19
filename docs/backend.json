@@ -1,0 +1,338 @@
+{
+  "entities": {
+    "Room": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Room",
+      "type": "object",
+      "description": "Represents a room in the hotel.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the room."
+        },
+        "roomNumber": {
+          "type": "string",
+          "description": "The room number or identifier."
+        },
+        "roomType": {
+          "type": "string",
+          "description": "Type of room (e.g., Single, Double, Suite)."
+        },
+        "capacity": {
+          "type": "number",
+          "description": "Maximum occupancy of the room."
+        },
+        "pricePerNight": {
+          "type": "number",
+          "description": "Price per night for the room."
+        },
+        "amenities": {
+          "type": "array",
+          "description": "List of amenities available in the room.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "imageId": {
+          "type": "string",
+          "description": "ID of the placeholder image for the room."
+        }
+      },
+      "required": [
+        "id",
+        "roomNumber",
+        "roomType",
+        "capacity",
+        "pricePerNight"
+      ]
+    },
+    "Reservation": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Reservation",
+      "type": "object",
+      "description": "Represents a room reservation made by a user.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the reservation."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N Reservation)"
+        },
+        "roomId": {
+          "type": "string",
+          "description": "Reference to Room. (Relationship: Room 1:N Reservation)"
+        },
+        "checkInDate": {
+          "type": "string",
+          "description": "Check-in date for the reservation.",
+          "format": "date-time"
+        },
+        "checkOutDate": {
+          "type": "string",
+          "description": "Check-out date for the reservation.",
+          "format": "date-time"
+        },
+        "numberOfGuests": {
+          "type": "number",
+          "description": "Number of guests for the reservation."
+        },
+        "totalPrice": {
+          "type": "number",
+          "description": "Total price for the reservation."
+        },
+        "reservationDate": {
+          "type": "string",
+          "description": "Date the reservation was made.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "roomId",
+        "checkInDate",
+        "checkOutDate",
+        "numberOfGuests",
+        "totalPrice",
+        "reservationDate"
+      ]
+    },
+    "User": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "User",
+      "type": "object",
+      "description": "Represents a user of the application.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the user."
+        },
+        "firstName": {
+          "type": "string",
+          "description": "First name of the user."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "Last name of the user."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the user.",
+          "format": "email"
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Phone number of the user."
+        },
+        "avatarImageId": {
+          "type": "string",
+          "description": "ID of the placeholder image for the user's avatar."
+        },
+        "isAdmin": {
+          "type": "boolean",
+          "description": "Indicates if the user has administrative privileges."
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "email"
+      ]
+    },
+    "ServiceRequest": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "ServiceRequest",
+      "type": "object",
+      "description": "Represents a service request made by a user for a specific room.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the service request."
+        },
+        "userId": {
+          "type": "string",
+          "description": "Reference to User. (Relationship: User 1:N ServiceRequest)"
+        },
+        "roomId": {
+          "type": "string",
+          "description": "Reference to Room. (Relationship: Room 1:N ServiceRequest)"
+        },
+        "requestType": {
+          "type": "string",
+          "description": "Type of service requested (e.g., Food Order, Room Service, Cleaning, Laundry)."
+        },
+        "requestDetails": {
+          "type": "string",
+          "description": "Details of the service request (e.g., specific food items, cleaning instructions)."
+        },
+        "requestDate": {
+          "type": "string",
+          "description": "Date the service was requested.",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of the service request (e.g., Pending, In Progress, Completed)."
+        }
+      },
+      "required": [
+        "id",
+        "userId",
+        "roomId",
+        "requestType",
+        "requestDetails",
+        "requestDate",
+        "status"
+      ]
+    },
+    "MenuItem": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MenuItem",
+      "type": "object",
+      "description": "Represents an item on the hotel's food and beverage menu.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the menu item."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the menu item."
+        },
+        "description": {
+          "type": "string",
+          "description": "A brief description of the menu item."
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the menu item."
+        },
+        "category": {
+          "type": "string",
+          "description": "Category of the menu item (e.g., Appetizer, Main Course, Dessert, Beverage)."
+        },
+        "available": {
+          "type": "boolean",
+          "description": "Whether the menu item is currently available."
+        },
+        "imageId": {
+          "type": "string",
+          "description": "ID of the placeholder image for the menu item."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "price",
+        "category",
+        "available"
+      ]
+    },
+    "Event": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Event",
+      "type": "object",
+      "description": "Represents an event held at the hotel.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the event."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the event."
+        },
+        "date": {
+          "type": "string",
+          "description": "Date of the event.",
+          "format": "date-time"
+        },
+        "location": {
+          "type": "string",
+          "description": "Location of the event within the hotel."
+        },
+        "description": {
+          "type": "string",
+          "description": "A description of the event."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "date",
+        "location",
+        "description"
+      ]
+    },
+    "Staff": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Staff",
+      "type": "object",
+      "description": "Represents a staff member of the hotel.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the staff member."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the staff member."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email of the staff member.",
+          "format": "email"
+        },
+        "role": {
+          "type": "string",
+          "description": "Role of the staff member (e.g., Manager, Housekeeping)."
+        },
+        "avatarImageId": {
+          "type": "string",
+          "description": "ID of the placeholder image for the staff member's avatar."
+        }
+      },
+      "required": ["id", "name", "email", "role"]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous",
+      "google.com"
+    ]
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Stores user profile data. Path-based ownership ensures only the user can access their own profile."
+    },
+    "/rooms/{roomId}": {
+      "schema": { "$ref": "#/entities/Room" },
+      "description": "Stores room details. Publicly accessible for browsing, but write access restricted to admins."
+    },
+    "/users/{userId}/reservations/{reservationId}": {
+      "schema": { "$ref": "#/entities/Reservation" },
+      "description": "Stores reservation data for a specific user."
+    },
+    "/users/{userId}/serviceRequests/{serviceRequestId}": {
+      "schema": { "$ref": "#/entities/ServiceRequest" },
+      "description": "Stores service requests made by users. Path-based ownership, ensuring users can only manage their own requests."
+    },
+    "/menuItems/{menuItemId}": {
+      "schema": { "$ref": "#/entities/MenuItem" },
+      "description": "Stores menu items. Publicly readable, but only writable by admins."
+    },
+    "/events/{eventId}": {
+      "schema": { "$ref": "#/entities/Event" },
+      "description": "Stores hotel events. Publicly readable, but only writable by admins."
+    },
+    "/staff/{staffId}": {
+      "schema": { "$ref": "#/entities/Staff" },
+      "description": "Stores hotel staff information. Only readable and writable by admins."
+    }
+  }
+}
